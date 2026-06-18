@@ -1,3 +1,8 @@
+> [!WARNING]
+> **This project is deprecated and no longer maintained.**
+> 
+> Please use [xray-matryoshka](https://github.com/lizard-w1zard/xray-matryoshka) instead — a full multi-node Ansible deployment with VLESS+REALITY+gRPC, automated key management, and GitHub Gist subscription support.
+
 # xray-docker-compose
 
 Docker-based setup for Xray (VLESS over REALITY).  
