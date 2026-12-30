@@ -1,15 +1,17 @@
 services:
   xray:
-    build:
-      context: ./docker/xray
+    image: ghcr.io/lizard-w1zard/xray-docker-compose:latest
     container_name: "xray"
     restart: unless-stopped
     ports:
       - "443:443"
     environment:
+      - MODE=${MODE:-reality}
+      - SERVER_HOST=${SERVER_HOST}
       - UUID=${UUID}
       - DEST=${DEST}
       - PRIVATE_KEY=${PRIVATE_KEY}
       - SID=${SID}
     volumes:
-      - ./docker/xray/config.json.tpl:/etc/xray/config.json.tpl
+      - ./docker/xray/conf:/etc/xray/conf:ro
+      - ./logs:/var/log/xray
