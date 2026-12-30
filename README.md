@@ -11,10 +11,10 @@ The Docker image is based on [teddysun/xray](https://hub.docker.com/r/teddysun/x
 
 ## Features
 
-- ✅ Config templating via envsubst
-- ✅ VLESS + REALITY and VLESS + REALITY + gRPC configs (`MODE=reality|grpc`)
-- ✅ Ready-to-copy VLESS connection link written on startup
-- ✅ Docker Compose deployment
+- Config templating via envsubst
+- VLESS + REALITY and VLESS + REALITY + gRPC configs (`MODE=reality|grpc`)
+- Ready-to-copy VLESS connection link written on startup
+- Docker Compose deployment
 
 ## Requirements
 
