@@ -1,3 +1,6 @@
 *.json
 *.conf
 .env
+.env.bak.*
+logs/
+.kilo

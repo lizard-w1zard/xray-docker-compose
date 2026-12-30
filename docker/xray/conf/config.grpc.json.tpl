@@ -10,14 +10,13 @@
       "settings": {
         "clients": [
           {
-            "id": "${UUID}",
-            "flow": "xtls-rprx-vision"
+            "id": "${UUID}"
           }
         ],
         "decryption": "none"
       },
       "streamSettings": {
-        "network": "tcp",
+        "network": "grpc",
         "security": "reality",
         "realitySettings": {
           "show": false,
@@ -25,16 +24,19 @@
           "serverNames": ["${DEST}"],
           "privateKey": "${PRIVATE_KEY}",
           "shortIds": ["${SID}"]
+        },
+        "grpcSettings": {
+          "serviceName": "grpc"
         }
       },
-			"sniffing": {
-				"enabled": true,
-				"destOverride": [
-					"http",
-					"tls",
+      "sniffing": {
+        "enabled": true,
+        "destOverride": [
+          "http",
+          "tls",
           "quic"
-				]
-			}
+        ]
+      }
     }
   ],
   "outbounds": [
@@ -60,7 +62,6 @@
       {
         "type": "field",
         "ip": [
-          "geoip:cn",
           "geoip:private"
         ],
         "outboundTag": "blocked"
