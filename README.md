@@ -3,7 +3,7 @@
 Docker-based setup for Xray.  
 Perfect for self-hosted, obfuscated, and TLS-protected Xray deployments.
 
-## 📌 About Xray
+## About Xray
 
 This project uses [Xray](https://github.com/XTLS/Xray-core) under the hood — a high-performance proxy platform supporting VLESS, VMess, and more.
 
@@ -75,7 +75,7 @@ After startup the connection link is written to `./logs/vless-link.txt` and prin
 
 6. Run the project:
     ``` bash
-    docker compose up -d --build
+    docker compose up -d
     ```
 
 ## Environment Variables
