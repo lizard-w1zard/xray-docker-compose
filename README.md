@@ -107,7 +107,5 @@ If any required variable is empty, the container still starts and renders the co
 
 MIT — see [LICENSE](./LICENSE)
 
-## Disclaimer
-
-This project is provided for educational and testing purposes only.  
-Use at your own risk. Respect the laws of your jurisdiction.
+## Contributing
+PRs are welcome, and issues are appreciated.
